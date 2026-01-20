@@ -1,0 +1,87 @@
+.details-bg {
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  min-height: 100vh;
+  width: 100%;
+  position: relative;
+}
+
+.details-overlay {
+  backdrop-filter: blur(10px);
+  background: rgba(0,0,0,0.7);
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+.details-container {
+  display: flex;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: auto;
+  color: white;
+}
+
+.details-left {
+  width: 35%;
+}
+
+.details-image {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+  box-shadow: 0 0 12px rgba(0,0,0,0.6);
+}
+
+.meta p {
+  margin: 0.4rem 0;
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+.details-right {
+  width: 65%;
+}
+
+.details-right h2 {
+  margin-bottom: 1rem;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.description {
+  line-height: 1.6;
+  opacity: 0.95;
+  margin-bottom: 2rem;
+}
+
+.screenshots {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.screenshots img {
+  width: 100%;
+  border-radius: 8px;
+  transition: transform 0.2s;
+}
+
+.screenshots img:hover {
+  transform: scale(1.04);
+}
+
+.trailer-section {
+  margin: 2rem 0;
+}
+
+.trailer-section h3 {
+  margin-bottom: 1rem;
+  font-size: 1.4rem;
+}
+
+.trailer-video {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.6);
+}

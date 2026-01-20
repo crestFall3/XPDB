@@ -1,0 +1,56 @@
+.navbar {
+  background: var(--card-bg);
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #222;
+}
+
+.logo {
+  color: var(--accent);
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.nav-links li a:hover {
+  color: var(--accent);
+}
+
+.search-form {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.search-form input {
+  padding: 0.35rem 0.5rem;
+  border-radius: 6px;
+  border: none;
+  background: #2a2a2a;
+  color: var(--text);
+}
+
+.search-form input::placeholder {
+  color: var(--muted);
+}
+
+.search-form button {
+  padding: 0.35rem 0.6rem;
+  border: none;
+  border-radius: 6px;
+  background: var(--accent);
+  color: #121212;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.search-form button:hover {
+  background: #38b0e0;
+}
